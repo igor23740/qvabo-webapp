@@ -130,6 +130,8 @@ function handleFiles(files) {
         {
             const reader = new FileReader();
             reader.onload = (e) => {
+                const currentLimit = (cfgOf(selectedModel) && cfgOf(selectedModel).maxFiles) || 10;
+                if (uploadedImages.length >= currentLimit) return;
                 uploadedImages.push({
                     file: file,
                     dataUrl: e.target.result
@@ -462,10 +464,10 @@ const modelConfigs = {
         maxFiles: 14          // 17.08: потолок разработчика (kie image_input ≤14; Nano Direct тоже slice 14)
     },
     'nano-banana-21': {
-        // 09.10.2026 (слово владельца): Nano-Banana 2.1 (Google) через CometAPI, формат Gemini generateContent (в боте ветка Nano Comet *).
+        // 09.10.2026 (слово владельца): Nano-Banana 2.1 (Google) через Kie, модель nano-banana-2-1.
         // Только после покупки пакета: на бесплатных баллах бэкенд отвечает отказом по тарифу, бесплатные генерации остаются на Nano-Banana 2.
-        // Веса 1K / 2K / 4K = 4 / 5 / 10 б по чекам журнала CometAPI 09.10 вечер (Gen Weight 'nano-banana-21'), пол 45 % чистыми. Форматы: палитра 2.1 (14 и auto, с 1:4, 4:1, 1:8, 8:1).
-        // До 14 фото (CometAPI: «up to 14 reference images»). Витрина: картинка владельца после первой генерации, до неё заглушка в палитре фронта.
+        // Веса 1K / 2K / 4K = 6 / 5 / 10 б по чекам журнала CometAPI 09.10 вечер (Gen Weight 'nano-banana-21'), пол 45 % чистыми. Форматы: палитра 2.1 (14 и auto, с 1:4, 4:1, 1:8, 8:1).
+        // До 10 фото по контракту Kie. Витрина: картинка владельца после первой генерации, до неё заглушка в палитре фронта.
         aspectRatios: [
             {value:'auto',icon:'▢'}, {value:'8:1',icon:'▬'}, {value:'4:1',icon:'▬'}, {value:'21:9',icon:'▬'}, {value:'16:9',icon:'▬'},
             {value:'3:2',icon:'▬'}, {value:'4:3',icon:'▬'}, {value:'5:4',icon:'▢'},
@@ -479,7 +481,7 @@ const modelConfigs = {
         ],
         defaultAspect: '1:1',
         defaultRes: '1K',
-        maxFiles: 14,
+        maxFiles: 10,
         // 09.10 вечер, слово владельца: правило доступа («только после покупки») = внутренняя кухня, в интерфейс не пишем;
         // кого не пустило, тому объясняет текст отказа бота.
         // 09.10 вечер: витрина = первая генерация владельца в боте (2K), слово владельца «Закинь его в placeholder. В боте».
