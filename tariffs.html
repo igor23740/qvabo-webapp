@@ -489,11 +489,19 @@
             .header p { font-size: 15px; }
         }
     </style>
+    <style>
+        .plan.plan-featured {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.5), 0 0 26px rgba(124, 58, 237, 0.35);
+        }
+        .plan.plan-featured .plan-ribbon {
+            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+            color: #ffffff;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
-
-        <!-- Дублирующая кнопка «Назад» -->
         <div class="topbar">
             <a class="back-btn" href="index.html" id="backBtn">
                 <span class="arrow">←</span> Назад
@@ -501,7 +509,6 @@
         </div>
 
       <main>
-        <!-- Header (название бота видно для модерации платежей) -->
         <div class="header">
             <span class="brand">
                 <span class="logo">🎨</span>
@@ -511,11 +518,7 @@
             <p>Пакеты генераций для бота QVABO Studio</p>
         </div>
 
-        <!-- Тарифы (раскладка заложена под 3 пакета) -->
         <div class="plans">
-
-            <!-- ТАРИФ 1 — активный MVP -->
-            <!-- TODO: заменить название, цену и состав на реальные данные -->
             <div class="plan active">
                 <span class="plan-ribbon">Доступно сейчас</span>
                 <div class="plan-head">
@@ -530,46 +533,58 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>140 баллов</b> на картинки и видео</span></li>
-                    <li><span class="check">✓</span><span>Например: 10 картинок Seedream 5 Pro и 2 ролика Kling 3.0 по 5 секунд, или 4 черновика Seedance 2.0 в 480p</span></li>
+                    <li><span class="check">✓</span><span><b>140&nbsp;баллов</b> на картинки и видео (2,79 ₽/балл)</span></li>
+                    <li><span class="check">✓</span><span>Например: 10 картинок Seedream 5 Pro (1K) и 2 ролика Kling 3.0 по 5 секунд (со звуком), или 3 черновика Seedance 2.0 в 480p</span></li>
+                    <li><span class="check">✓</span><span>Все модели, кроме Vidu, Flux 3 и Wan 3.0 (они с тарифа «Для видео»)</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
-                    <li><span class="check">✓</span><span>Все модели, кроме <b>Vidu</b>, <b>Flux 3</b> и <b>Wan 3.0</b> (они с тарифа «Для видео»)</span></li>
                     <li><span class="check">✓</span><span>Загрузка своих фото и инструменты обработки</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🖼 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
-                    <!-- 18.07: Seedream 5 Lite на тарифах без nsfw_off (Старт/Тизер) = 5 баллов (анти-обход фильтра,
-                         подмена веса в Balance Cost Check главного воркфлоу); на Промо/Трейлере/Блокбастере — базовые 2. -->
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">5 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <div class="vr-foot">За ролик 1–15 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
-                    <div class="vr-foot">Остальные модели картинок — от 1 до 14 баллов за штуку.</div>
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр. Остальные модели картинок, от 3 до 14 баллов за штуку.</div>
                 </div>
                 <button class="pay-btn" data-package="start">
                     Оплатить <span class="price-tag">390&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ ВИДЕО — «Для видео» (плашка «Тизер»). Скрыт для не-whitelist, как сама видео-вкладка. -->
             <div class="plan active" id="videoPlan" style="display:none;">
                 <span class="plan-ribbon">Тизер</span>
                 <div class="plan-head">
@@ -580,57 +595,68 @@
                     </div>
                 </div>
                 <div class="plan-price">
-                    <span class="amount">890&nbsp;₽</span>
+                    <span class="amount">990&nbsp;₽</span>
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>330 баллов</b>, на видео и картинки</span></li>
-                    <li><span class="check">✓</span><span>1 ролик Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели студии, включая <b>Vidu</b>, <b>Flux 3</b> и <b>Wan 3.0</b></span></li>
+                    <li><span class="check">✓</span><span><b>380&nbsp;баллов</b> на видео и картинки (2,61 ₽/балл, выгода 6,5%)</span></li>
+                    <li><span class="check">✓</span><span>1 ролик Seedance 2.5 по 10 секунд в 720p + запас на картинки</span></li>
+                    <li><span class="check">✓</span><span>Все модели студии, включая Vidu, Flux 3 и Wan 3.0</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">5 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="teaser">
-                    Оплатить <span class="price-tag">890&nbsp;₽</span>
+                    Оплатить <span class="price-tag">990&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ «Сцена» (key scene), 02.10.2026: 1 720 ₽ / 660 баллов, между «Для видео» и «Промо».
-                 Фильтр снят (Credit Balance nsfw_off), таблица стоимости как у «Промо». Текст утверждён владельцем 01.10,
-                 счётчик «по 10 секунд» по его слову 02.10. Скрыт для не-whitelist, как видео-тариф. -->
             <div class="plan active" id="scenePlan" style="display:none;">
-                <span class="plan-ribbon">Самый популярный</span>
+                <span class="plan-ribbon">Без фильтра</span>
                 <div class="plan-head">
                     <span class="plan-emoji">🎭</span>
                     <div>
@@ -643,58 +669,68 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>660 баллов</b>, на видео и картинки</span></li>
-                    <li><span class="check">✓</span><span>2 ролика Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели студии, включая <b>Vidu</b>, <b>Flux 3</b> и <b>Wan 3.0</b></span></li>
-                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются.</span></li>
+                    <li><span class="check">✓</span><span><b>690&nbsp;баллов</b> на видео и картинки (2,49 ₽/балл, выгода 10,5%)</span></li>
+                    <li><span class="check">✓</span><span>2 ролика Seedance 2.5 по 10 секунд в 720p + запас на 150 баллов</span></li>
+                    <li><span class="check">✓</span><span>Все модели студии, включая Vidu, Flux 3 и Wan 3.0</span></li>
+                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261206a">Подробнее в справке</a>.</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">FLUX.2 MAX · премиум-картинка</span><span class="b">1K 6 · 2K 14</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">3 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <!-- 09.10.2026: прямой Google снят, Nano-Banana 2 на «Сцене» и выше идёт через kie (4 / 6 / 8, фильтр kie остаётся); Nano-Banana 2.1 через CometAPI, 4 / 5 / 10 по чекам журнала CometAPI 09.10 вечер. -->
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
                     <div class="vr-row"><span class="m">Nano-Banana 2</span><span class="b">1K 4 · 2K 6 · 4K 8</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Grok Imagine · картинка · без фильтра</span><span class="b">2 · по промпту 4 кадра · по фото 1</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Grok Imagine · картинка</span><span class="b">3 · по промпту 1–5 кадров · по фото 1</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="scene">
                     Оплатить <span class="price-tag">1&nbsp;720&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ «Промо» (key promo) — ходовой видео-пакет под беглецов Dreamina (05.07 вечер).
-                 Витрина: 1 000 баллов + 50 бонусом; бэкенд зачисляет честные 1 050 (Buy Prepare promo).
-                 Скрыт для не-whitelist, как видео-тариф. -->
-            <div class="plan active" id="promoPlan" style="display:none;">
-                <span class="plan-ribbon">Бонус +50</span>
+            <div class="plan active plan-featured" id="promoPlan" style="display:none;">
+                <span class="plan-ribbon">Самый популярный</span>
                 <div class="plan-head">
                     <span class="plan-emoji">🎥</span>
                     <div>
@@ -707,62 +743,73 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>1&nbsp;000 баллов</b> — на видео и картинки</span></li>
-                    <li><span class="check">✓</span><span><b>+50 баллов бонусом</b> — итого 1&nbsp;050 на балансе</span></li>
-                    <li><span class="check">✓</span><span>3 ролика Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели картинок + <b>Veo 3.1</b>, <b>Wan 3.0</b>, <b>Vidu Q4</b> и <b>Q3</b> (Ad, Turbo), <b>Seedance 2.5</b>, <b>Seedance 2.0</b>, <b>Seedance 2.0 Mini</b>, <b>MiniMax H3</b>, <b>Gemini Omni Video</b>, <b>Grok Imagine Video 1.5</b>, <b>Kling 3.0</b> и <b>Kling Motion Control</b></span></li>
-                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261021a">Подробнее в справке</a></span></li>
+                    <li><span class="check">✓</span><span><b>1&nbsp;070&nbsp;баллов&nbsp;+&nbsp;50&nbsp;бонусом</b> — итого 1 120 на балансе (2,40 ₽/балл, выгода 13,8%)</span></li>
+                    <li><span class="check">✓</span><span>4 ролика Seedance 2.5 по 10 секунд в 720p</span></li>
+                    <li><span class="check">✓</span><span>Все модели картинок + Veo 3.1, Wan 3.0, Seedance 2.5, Seedance 2.0, Seedance 2.0 Mini, Vidu, MiniMax H3, MiniMax H3 Max, Gemini Omni Video, Grok Imagine Video 1.5, Kling 4.0, Kling 3.0 и Kling Motion Control</span></li>
+                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261206a">Подробнее в справке</a>.</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">FLUX.2 MAX · премиум-картинка</span><span class="b">1K 6 · 2K 14</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">3 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <!-- 09.10.2026: прямой Google снят, Nano-Banana 2 на «Сцене» и выше идёт через kie (4 / 6 / 8, фильтр kie остаётся); Nano-Banana 2.1 через CometAPI, 4 / 5 / 10 по чекам журнала CometAPI 09.10 вечер. -->
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
                     <div class="vr-row"><span class="m">Nano-Banana 2</span><span class="b">1K 4 · 2K 6 · 4K 8</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Grok Imagine · картинка · без фильтра</span><span class="b">2 · по промпту 4 кадра · по фото 1</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Grok Imagine · картинка</span><span class="b">3 · по промпту 1–5 кадров · по фото 1</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="promo">
                     Оплатить <span class="price-tag">2&nbsp;690&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ «Трейлер» (key pro) — большой видео-пакет. Скрыт для не-whitelist, как видео-тариф. -->
             <div class="plan active" id="proPlan" style="display:none;">
                 <span class="plan-ribbon">Выгоднее</span>
                 <div class="plan-head">
                     <span class="plan-emoji">🎞️</span>
                     <div>
                         <div class="plan-name">Трейлер</div>
-                        <div class="plan-tagline">Когда тизера уже мало</div>
+                        <div class="plan-tagline">Для серии роликов и монтажа</div>
                     </div>
                 </div>
                 <div class="plan-price">
@@ -770,56 +817,66 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>1&nbsp;500 баллов</b> — на видео и картинки</span></li>
-                    <li><span class="check">✓</span><span>5 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели картинок + <b>Veo 3.1</b>, <b>Wan 3.0</b>, <b>Vidu Q4</b> и <b>Q3</b> (Ad, Turbo), <b>Seedance 2.5</b>, <b>Seedance 2.0</b>, <b>Seedance 2.0 Mini</b>, <b>MiniMax H3</b>, <b>Gemini Omni Video</b>, <b>Grok Imagine Video 1.5</b>, <b>Kling 3.0</b> и <b>Kling Motion Control</b></span></li>
-                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261021a">Подробнее в справке</a></span></li>
+                    <li><span class="check">✓</span><span><b>1&nbsp;630&nbsp;баллов</b> на видео и картинки (2,33 ₽/балл, выгода 16,5%)</span></li>
+                    <li><span class="check">✓</span><span>6 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
+                    <li><span class="check">✓</span><span>Все модели картинок + Veo 3.1, Wan 3.0, Seedance 2.5, Seedance 2.0, Seedance 2.0 Mini, Vidu, MiniMax H3, MiniMax H3 Max, Gemini Omni Video, Grok Imagine Video 1.5, Kling 4.0, Kling 3.0 и Kling Motion Control</span></li>
+                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261206a">Подробнее в справке</a>.</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">FLUX.2 MAX · премиум-картинка</span><span class="b">1K 6 · 2K 14</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">3 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <!-- 09.10.2026: прямой Google снят, Nano-Banana 2 на «Сцене» и выше идёт через kie (4 / 6 / 8, фильтр kie остаётся); Nano-Banana 2.1 через CometAPI, 4 / 5 / 10 по чекам журнала CometAPI 09.10 вечер. -->
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
                     <div class="vr-row"><span class="m">Nano-Banana 2</span><span class="b">1K 4 · 2K 6 · 4K 8</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Grok Imagine · картинка · без фильтра</span><span class="b">2 · по промпту 4 кадра · по фото 1</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Grok Imagine · картинка</span><span class="b">3 · по промпту 1–5 кадров · по фото 1</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="pro">
                     Оплатить <span class="price-tag">3&nbsp;790&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ «Блокбастер» (key max) — максимальный видео-пакет. ПРОДАЁТСЯ с 17.07.2026
-                 (вариант А пересчёта: 2 800 баллов / 6 990 ₽ = балл 2,50 — при 3 000/2,33 дорогие
-                 модели давали заработок ниже директивы ≥30%; ключ max в Buy Prepare добавлен). -->
             <div class="plan active" id="maxPlan" style="display:none;">
                 <span class="plan-ribbon">Максимум</span>
                 <div class="plan-head">
@@ -834,56 +891,66 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>2&nbsp;800 баллов</b> — запас на месяц активной генерации видео</span></li>
-                    <li><span class="check">✓</span><span>10 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели картинок + <b>Veo 3.1</b>, <b>Wan 3.0</b>, <b>Vidu Q4</b> и <b>Q3</b> (Ad, Turbo), <b>Seedance 2.5</b>, <b>Seedance 2.0</b>, <b>Seedance 2.0 Mini</b>, <b>MiniMax H3</b>, <b>Gemini Omni Video</b>, <b>Grok Imagine Video 1.5</b>, <b>Kling 3.0</b> и <b>Kling Motion Control</b></span></li>
-                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261021a">Подробнее в справке</a></span></li>
+                    <li><span class="check">✓</span><span><b>3&nbsp;100&nbsp;баллов</b> — запас на месяц активной генерации видео (2,25 ₽/балл, выгода 19,1%)</span></li>
+                    <li><span class="check">✓</span><span>11 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
+                    <li><span class="check">✓</span><span>Все модели картинок + Veo 3.1, Wan 3.0, Seedance 2.5, Seedance 2.0, Seedance 2.0 Mini, Vidu, MiniMax H3, MiniMax H3 Max, Gemini Omni Video, Grok Imagine Video 1.5, Kling 4.0, Kling 3.0 и Kling Motion Control</span></li>
+                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261206a">Подробнее в справке</a>.</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">FLUX.2 MAX · премиум-картинка</span><span class="b">1K 6 · 2K 14</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">3 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <!-- 09.10.2026: прямой Google снят, Nano-Banana 2 на «Сцене» и выше идёт через kie (4 / 6 / 8, фильтр kie остаётся); Nano-Banana 2.1 через CometAPI, 4 / 5 / 10 по чекам журнала CometAPI 09.10 вечер. -->
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
                     <div class="vr-row"><span class="m">Nano-Banana 2</span><span class="b">1K 4 · 2K 6 · 4K 8</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Grok Imagine · картинка · без фильтра</span><span class="b">2 · по промпту 4 кадра · по фото 1</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Grok Imagine · картинка</span><span class="b">3 · по промпту 1–5 кадров · по фото 1</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="max">
                     Оплатить <span class="price-tag">6&nbsp;990&nbsp;₽</span>
                 </button>
             </div>
-
-            <!-- ТАРИФ «Киностудия» (key studio) — верхний якорь, 21.09.2026 по слову владельца «выкатывай»:
-                 11 900 ₽ / 3 800 баллов (балл 3,13, дороже Блокбастера, «самый дешёвый балл» НЕ писать), крючок = рефералка,
-                 единственная карточка с её упоминанием. Пакет и цена на бэке берутся из web_tariff_registry (Buy Prepare). -->
             <div class="plan active" id="studioPlan" style="display:none;">
                 <span class="plan-ribbon">Для студий</span>
                 <div class="plan-head">
@@ -898,58 +965,70 @@
                     <span class="unit">разовый платёж</span>
                 </div>
                 <ul class="plan-features">
-                    <li><span class="check">✓</span><span><b>3&nbsp;800 баллов</b> одним платежом: запас на месяц ежедневной генерации видео</span></li>
-                    <li><span class="check">✓</span><span><b>В 27 раз</b> больше баллов, чем на «Старте»</span></li>
-                    <li><span class="check">✓</span><span>14 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
-                    <li><span class="check">✓</span><span>Все модели картинок + <b>Veo 3.1</b>, <b>Wan 3.0</b>, <b>Vidu Q4</b> и <b>Q3</b> (Ad, Turbo), <b>Seedance 2.5</b>, <b>Seedance 2.0</b>, <b>Seedance 2.0 Mini</b>, <b>MiniMax H3</b>, <b>Gemini Omni Video</b>, <b>Grok Imagine Video 1.5</b>, <b>Kling 3.0</b> и <b>Kling Motion Control</b></span></li>
-                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261021a">Подробнее в справке</a></span></li>
+                    <li><span class="check">✓</span><span><b>5&nbsp;450&nbsp;баллов</b> одним платежом — лучший курс 2,18 ₽/балл (выгода 21,6%)</span></li>
+                    <li><span class="check">✓</span><span>В 39 раз больше баллов, чем на «Старте»</span></li>
+                    <li><span class="check">✓</span><span>20 роликов Seedance 2.5 по 10 секунд в 720p</span></li>
+                    <li><span class="check">✓</span><span>Все модели картинок + Veo 3.1, Wan 3.0, Seedance 2.5, Seedance 2.0, Seedance 2.0 Mini, Vidu, MiniMax H3, MiniMax H3 Max, Gemini Omni Video, Grok Imagine Video 1.5, Kling 4.0, Kling 3.0 и Kling Motion Control</span></li>
+                    <li><span class="check">✓</span><span>Фильтр отключён на этом тарифе у всех моделей, где это возможно технически. Чувствительные темы не блокируются. <a href="faq.html?v=20261206a">Подробнее в справке</a>.</span></li>
                     <li><span class="check">✓</span><span><b>Баланс не сгорает</b>, тратьте, когда удобно</span></li>
-                    <li><span class="check">✓</span><span><b>Реферальная программа «Платят оба»:</b> 20&nbsp;% с пакета каждого приглашённого Лайтами, со статусом «Амбассадор» 40&nbsp;%, с пакета от 1&nbsp;000 баллов видео обоим. <a href="https://qvabo.studio/app/referral" target="_blank" rel="noopener noreferrer">Подробнее о программе</a></span></li>
+                    <li><span class="check">✓</span><span><b>Реферальная программа «Платят оба»:</b> бонусные генерации «Лайт» с первой покупки каждого приглашённого, с пакета от «Промо» — бонус-видео обоим. <a href="https://qvabo.studio/app/referral" target="_blank" rel="noopener noreferrer">Подробнее о программе</a></span></li>
                 </ul>
                 <div class="vid-rate">
                     <div class="vr-title">🎬 Стоимость генерации в баллах</div>
-                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 108–216 · 4K 168–336</span></div>
-                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 12–45 · 720p 24–90 · 1080p 48–180</span></div>
-                    <!-- 09.10.2026: Vidu Q4 вместо Mix (3–16 с, 4 / 8,2 / 10,4 / 16,4 / 33,6 б/с), Ad и Turbo на Q3 под пол 45 % (8,7 / 10,4 и 4,4 / 5,7 б/с);
-                         вилки = Math.round(вес × сек) по всем длинам, как списывает Balance Cost Check. -->
-                    <div class="vr-row"><span class="m">Vidu Q4 · видео со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Ad · видео со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
-                    <div class="vr-row"><span class="m">Vidu Q3 Turbo · видео со звуком</span><span class="b">720p 18–66 · 1080p 23–86</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 6 · 720p 14 баллов/с (4–30 с). За 5 с — 30 или 70 баллов</span></div>
+                    <div class="vr-row"><span class="m">Veo 3.1 · видео со звуком</span><span class="b">720p/1080p 110–220 · 4K 168–336</span></div>
+                    <div class="vr-row"><span class="m">Flux 3 · видео 5–20 с</span><span class="b">720p 60–240 · 1080p 100–400</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni Flash 1.1 · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90 · с видео-референсом 72 / 108</span></div>
+                    <div class="vr-row"><span class="m">Wan 3.0 · видео со звуком</span><span class="b">480p 14–53 · 720p 28–105 · 1080p 56–210</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.5 · видео со звуком</span><span class="b">480p / 720p / 1080p / 4K — 12 / 27 / 68 / 108 баллов/с. С видеовходом — 8 / 17 / 41 / 67 баллов/с за вход и результат.</span></div>
-                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 23–86 · 1080p 176–660 · 4K 358–1343</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.5 Flash</span><span class="b">480p 7 · 720p 16 баллов/с (4–30 с). За 5 с — 35 или 80 баллов</span></div>
+                    <div class="vr-row"><span class="m">Seedance 2.0</span><span class="b">480p 33–123 · 1080p 176–660 · 4K 358–1343</span></div>
                     <div class="vr-row"><span class="m">Seedance 2.0 Mini</span><span class="b">480p 10–38 · 720p 26–96</span></div>
-                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 26–52 · 4K 61–87</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q4 · сцена по фото или оживить фото, со звуком</span><span class="b">540p 12–64 · 720p 25–131 · 1080p 31–166 · 2K 49–262 · 4K 101–538</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Drama · фильм по сценарию со звуком</span><span class="b">10–180 с · 172–3096 (17,2 б/с)</span></div>
+                    <div class="vr-row"><span class="m">Vidu Q3 Ad · рекламный ролик со звуком</span><span class="b">720p 35–131 · 1080p 42–156</span></div>
+                    <div class="vr-row"><span class="m">Gemini Omni · видео со звуком</span><span class="b">720p/1080p 27–54 · 4K 63–90</span></div>
                     <div class="vr-row"><span class="m">MiniMax H3 · видео со звуком</span><span class="b">768p 28–105 · 2K 45–168 (с видео-образцом до 210 / 336)</span></div>
+                    <div class="vr-row"><span class="m">MiniMax H3 Max · видео со звуком</span><span class="b">480p 22–65 · 768p 35–105</span></div>
                     <div class="vr-row"><span class="m">Grok 1.5 · оживить фото</span><span class="b">480p 2–16 · 720p 2–29</span></div>
                     <div class="vr-row"><span class="m">Kling 4.0 · видео со звуком</span><span class="b">720p 37–369 · 1080p 55–549 (3–30 с; с видео на входе 720p 44–444 · 1080p 66–660)</span></div>
-                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 18–125 · Pro 23–169 · 4K 84–419</span></div>
-                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 25–253</span></div>
-                    <div class="vr-row"><span class="m">Midjourney V8.2 · заказ = 4 кадра</span><span class="b">Стандарт 7 · HD 11</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 · видео со звуком</span><span class="b">Std 30–147 · Pro 39–195 · 4K 98–487 (со звуком; без звука Std 20–98 · Pro 27–131)</span></div>
+                    <div class="vr-row"><span class="m">Kling 3.0 Omni · видео</span><span class="b">720p 20–98 · 1080p 27–131 · 4K 98–486 (3–15 с, без звука; со звуком 720p 27–131 · 1080p 33–162)</span></div>
+                    <div class="vr-row"><span class="m">Kling Motion Control</span><span class="b">720p 19–188 · 1080p 31–310</span></div>
+                    <div class="vr-row"><span class="m">Midjourney V8.2 · 4 кадра</span><span class="b">Создание, вариации, новый набор · STD и HD — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Niji 8 · 4 кадра</span><span class="b">Создание, вариации, новый набор, ремикс — 11</span></div>
+                    <div class="vr-row"><span class="m">Midjourney Video · создание и продление</span><span class="b">480p — 44 · 720p — 141</span></div>
                     <div class="vr-row"><span class="m">FLUX.2 MAX · премиум-картинка</span><span class="b">1K 6 · 2K 14</span></div>
-                    <div class="vr-row"><span class="m">FLUX 3 Video · до 20 секунд со звуком</span><span class="b">Черновик 4 · HD 11 · Full HD 18 за секунду</span></div>
                     <div class="vr-row"><span class="m">Recraft V4.1 Pro · картинка</span><span class="b">18 за штуку</span></div>
-                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">25 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft V4.1 Vector · SVG-файл</span><span class="b">26 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vector · SVG-файл</span><span class="b">Низкое 12 · Среднее 14 · Высокое 18 · Высокое с фото 28</span></div>
+                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 3 · Default 6 · Quality 9</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 1K · квадрат 1:1</span><span class="b">low 3 · medium 4 · high 5 · xhigh 8 · max 17</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 2K · квадрат 1:1</span><span class="b">low 5 · medium 8 · high 9 · xhigh 16 · max 34</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · 4K · квадрат 1:1</span><span class="b">low 7 · medium 12 · high 15 · xhigh 25 · max 56</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · GIF 512×512 · 9 кадров</span><span class="b">low 4 · medium 6 · high 7 · xhigh 11 · max 24</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · SVG 1K · Luna</span><span class="b">low 6 · medium 7 · high 8 · xhigh 11 · max 20</span></div>
+                    <div class="vr-row"><span class="m">GPT Image 2.6 · условия расчёта</span><span class="b">Sunburst и Flare. Примеры без фото; растровые форматы PNG/JPEG/WebP. Итог зависит от параметров и референсов — точная цена на кнопке пульта.</span></div>
                     <div class="vr-row"><span class="m">GPT Image 2.5 Sunburst · точный текст</span><span class="b">low 2 · medium 5 · high 11 · xhigh 22 · max 43</span></div>
                     <div class="vr-row"><span class="m">Qwen Image 3.0</span><span class="b">3 балла за изображение</span></div>
-                    <div class="vr-row"><span class="m">Ideogram V4 · надписи и постеры</span><span class="b">Лайт 1 · Turbo 2 · Default 4 · Quality 7</span></div>
-                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K - 3 · 2K - 6</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5.5 · создание и правка фото</span><span class="b">Без фото: 1K / 1.5K — 2 · 2K — 3. С фото: 3–9 баллов за результат по размеру и числу референсов; точная цена на кнопке пульта.</span></div>
+                    <div class="vr-row"><span class="m">Seedream 5 Pro · картинка</span><span class="b">1K 4 · 2K 7</span></div>
                     <div class="vr-row"><span class="m">Seedream 5 Lite · картинка</span><span class="b">3 за штуку</span></div>
                     <div class="vr-row"><span class="m">Grok Imagine 2.0 · картинка 2K</span><span class="b">4 · правка фото 5</span></div>
-                    <!-- 09.10.2026: прямой Google снят, Nano-Banana 2 на «Сцене» и выше идёт через kie (4 / 6 / 8, фильтр kie остаётся); Nano-Banana 2.1 через CometAPI, 4 / 5 / 10 по чекам журнала CometAPI 09.10 вечер. -->
+                    <div class="vr-row"><span class="m">Убрать фон · PNG без фона</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Recraft Crisp Upscale · увеличение до 4K</span><span class="b">1 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Topaz Upscale · восстановление деталей до 4K</span><span class="b">9 за штуку</span></div>
+                    <div class="vr-row"><span class="m">Ideogram Vectorizer · картинка в SVG</span><span class="b">9 за штуку</span></div>
                     <div class="vr-row"><span class="m">Nano-Banana 2</span><span class="b">1K 4 · 2K 6 · 4K 8</span></div>
-                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 6 · 2K 5 · 4K 10</span></div>
-                    <div class="vr-row"><span class="m">Grok Imagine · картинка · без фильтра</span><span class="b">2 · по промпту 4 кадра · по фото 1</span></div>
-                    <div class="vr-foot">За ролик 1–16 секунд по выбранной длительности и качеству; Motion Control — по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 — в 720p; одно фото = первый кадр.</div>
+                    <div class="vr-row"><span class="m">Nano-Banana 2.1 · новая версия</span><span class="b">1K 3 · 2K 4 · 4K 6</span></div>
+                    <div class="vr-row"><span class="m">Grok Imagine · картинка</span><span class="b">3 · по промпту 1–5 кадров · по фото 1</span></div>
+                    <div class="vr-foot">За ролик 1–30 секунд по выбранной длительности и качеству; Motion Control, по длине вашего видео (3–30 сек). Gemini Omni: ролики 4, 6, 8 или 10 секунд, фильтр контента Google не отключается. MiniMax H3: ролики 4–15 секунд со звуком, на выбор 768p (готовится втрое быстрее) или 2K; фильтр контента у модели не отключается. Seedance 2.5 поддерживает ролики 4–30 секунд с разрешением до 4K. Veo 3.1: ролики 4, 6 или 8 секунд со звуком; вертикаль 9:16 - в 720p; одно фото = первый кадр.</div>
                 </div>
                 <button class="pay-btn" data-package="studio">
                     Оплатить <span class="price-tag">11&nbsp;900&nbsp;₽</span>
                 </button>
             </div>
-
         </div>
 
-        <!-- Бесплатный вариант -->
         <div class="free-banner">
             <div class="fb-row">
                 <span class="fb-emoji">🎁</span>
@@ -964,17 +1043,14 @@
             </button>
         </div>
 
-        <!-- Footer -->
         <div class="footer-note">
             Оплата проходит безопасно внутри Telegram.<br>
             Вопросы по оплате — <a href="https://t.me/qvabo_support_bot" target="_blank" rel="noopener noreferrer">напишите в поддержку</a>
         </div>
       </main>
-
     </div>
 
     <div class="toast" id="toast">Открываю оплату…</div>
-
-    <script src="tariffs.js?v=20261002a"></script>
+    <script src="tariffs.js?v=20261206a"></script>
 </body>
 </html>
